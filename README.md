@@ -51,7 +51,7 @@ can be used to create interactive web applications.
 
 ## 📸 Screenshots
 
-Add your calculator application screenshot here.
+
 
 ## ⚙️ Getting Started
 
